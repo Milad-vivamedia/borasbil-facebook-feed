@@ -768,9 +768,9 @@
     <g:brand>BMW</g:brand>
     <brand>BMW</brand>
     <make>BMW</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/e69ff24584d240cb8f7856f7d826a03b/4eab4a41547f4ed698e38b67dd365e7e?format=jpeg&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/c29bb037da1c4fe68e701aaf4456541a/f6a8a8d630dc4120a5c00af8c07d37b7?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/e69ff24584d240cb8f7856f7d826a03b/4eab4a41547f4ed698e38b67dd365e7e?format=jpeg&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/c29bb037da1c4fe68e701aaf4456541a/f6a8a8d630dc4120a5c00af8c07d37b7?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>2 Series Coupé/Convertible</model>
@@ -2028,9 +2028,9 @@
     <g:brand>Polestar</g:brand>
     <brand>Polestar</brand>
     <make>Polestar</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/6bab9d7ceeb244e691f60ee2869c7586/aa213f422630425aaca5c9dd7832221b?format=jpeg&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/ce634cabb56c45118340e4a918613265/49d051ee8703496bb91d8bc8a78e63d8?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/6bab9d7ceeb244e691f60ee2869c7586/aa213f422630425aaca5c9dd7832221b?format=jpeg&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/ce634cabb56c45118340e4a918613265/49d051ee8703496bb91d8bc8a78e63d8?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>2</model>
@@ -2183,50 +2183,6 @@
     <g:condition>new</g:condition>
     <condition>new</condition>
     <state_of_vehicle>NEW</state_of_vehicle>
-    </item>
-    <item>
-    <g:id>9d8abc95-a54f-587d-ade1-ec1fe4332aec</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>9d8abc95-a54f-587d-ade1-ec1fe4332aec</vehicle_id>
-    <vehicle_registration_plate>ALF81Z</vehicle_registration_plate>
-    <g:title>Peugeot 3008 GT PureTech 130 A</g:title>
-    <title>Peugeot 3008 GT PureTech 130 A</title>
-    <g:description>GT PureTech 130 A. Från 3 130 kr/mån. Miltal: 4 511 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Reg.nr: ALF81Z. Kontakta oss för mer information.</g:description>
-    <description>GT PureTech 130 A. Från 3 130 kr/mån. Miltal: 4 511 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Reg.nr: ALF81Z. Kontakta oss för mer information.</description>
-    <g:link>https://borasbil.se/bilar/peugeot-3008-alf81z</g:link>
-    <link>https://borasbil.se/bilar/peugeot-3008-alf81z</link>
-    <url>https://borasbil.se/bilar/peugeot-3008-alf81z</url>
-    <g:brand>Peugeot</g:brand>
-    <brand>Peugeot</brand>
-    <make>Peugeot</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/3bef8367e02d43b5923d2cf414e385a1/7c1bba43a54c4d9b92a918eef9d673ba?format=jpeg&amp;w=800</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/3bef8367e02d43b5923d2cf414e385a1/7c1bba43a54c4d9b92a918eef9d673ba?format=jpeg&amp;w=800</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>3008</model>
-    <year>2023</year>
-    <mileage>
-      <value>45110</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>SUV</body_style>
-    <fuel_type>Gasoline</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>199000 SEK</g:price>
-    <price>199000 SEK</price>
-    <sale_price>199000 SEK</sale_price>
-    <address format="simple">
-      <component name="addr1">Bogesunds Bil Ulricehamn</component>
-      <component name="country">SE</component>
-    </address>
-    <dealer_id>c2d1288f-1959-4cbe-afd2-9e60608c9a6b</dealer_id>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
     </item>
     <item>
     <g:id>044fdda8-b403-5542-8229-05bc6e523d8a</g:id>
@@ -4463,9 +4419,9 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/5969c58b-77a8-41f7-9f74-76d3df8e467b/b7a264ed-7457-47b6-8b28-e56df77c5cfa?format=jpeg&amp;r=0000000&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/22a81f351d3d4c3790590340a57ab954/0c4ff40ad2d74e4d965d5c0d47ea9c60?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/5969c58b-77a8-41f7-9f74-76d3df8e467b/b7a264ed-7457-47b6-8b28-e56df77c5cfa?format=jpeg&amp;r=0000000&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/22a81f351d3d4c3790590340a57ab954/0c4ff40ad2d74e4d965d5c0d47ea9c60?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>V60</model>
@@ -4767,9 +4723,9 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/9f80011768d547b3bcec26c8fd2e7cda/5bae7df5c49c46cb895645eddcd6414a?format=jpeg&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/94e472192e5c41d4ac04ae931d5bfdfa/b1605cfebaea4ad7871f1b05508f20fa?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/9f80011768d547b3bcec26c8fd2e7cda/5bae7df5c49c46cb895645eddcd6414a?format=jpeg&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/94e472192e5c41d4ac04ae931d5bfdfa/b1605cfebaea4ad7871f1b05508f20fa?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>XC60</model>
@@ -5643,9 +5599,9 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/d1fae54b-c95f-4bcb-b7f8-504d7589a92e/a540a6d1-da9d-442c-882a-5dd4d985cae8?format=jpeg&amp;r=0000000&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/170089b5ee6a44ae8503511f7c4c9549/114f949d48e9403aa16ec3495898c460?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/d1fae54b-c95f-4bcb-b7f8-504d7589a92e/a540a6d1-da9d-442c-882a-5dd4d985cae8?format=jpeg&amp;r=0000000&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/170089b5ee6a44ae8503511f7c4c9549/114f949d48e9403aa16ec3495898c460?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>C40</model>
@@ -9283,8 +9239,8 @@
     <vehicle_registration_plate>CPX22J</vehicle_registration_plate>
     <g:title>Volvo XC60 B4 AWD Dies MomAdv Edt II</g:title>
     <title>Volvo XC60 B4 AWD Dies MomAdv Edt II</title>
-    <g:description>B4 AWD Dies MomAdv Edt II. Från 5 961 kr/mån. Miltal: 8 045 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: Diesel. Reg.nr: CPX22J. Kontakta oss för mer information.</g:description>
-    <description>B4 AWD Dies MomAdv Edt II. Från 5 961 kr/mån. Miltal: 8 045 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: Diesel. Reg.nr: CPX22J. Kontakta oss för mer information.</description>
+    <g:description>B4 AWD Dies MomAdv Edt II. Från 5 961 kr/mån. Miltal: 8 046 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: Diesel. Reg.nr: CPX22J. Kontakta oss för mer information.</g:description>
+    <description>B4 AWD Dies MomAdv Edt II. Från 5 961 kr/mån. Miltal: 8 046 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: Diesel. Reg.nr: CPX22J. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc60-cpx22j</g:link>
     <link>https://borasbil.se/bilar/volvo-xc60-cpx22j</link>
     <url>https://borasbil.se/bilar/volvo-xc60-cpx22j</url>
@@ -9299,7 +9255,7 @@
     <model>XC60</model>
     <year>2022</year>
     <mileage>
-      <value>80450</value>
+      <value>80460</value>
       <unit>KM</unit>
     </mileage>
     <body_style>SUV</body_style>
@@ -9652,50 +9608,6 @@
     <g:price>969000 SEK</g:price>
     <price>969000 SEK</price>
     <sale_price>969000 SEK</sale_price>
-    <address format="simple">
-      <component name="addr1">Borås Bil</component>
-      <component name="country">SE</component>
-    </address>
-    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>new</g:condition>
-    <condition>new</condition>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    </item>
-    <item>
-    <g:id>4de7ee7d-74ef-4526-814c-992468beeed7</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>4de7ee7d-74ef-4526-814c-992468beeed7</vehicle_id>
-    <vehicle_registration_plate>XLP06T</vehicle_registration_plate>
-    <g:title>Volvo XC90 T8 Ultra Dark</g:title>
-    <title>Volvo XC90 T8 Ultra Dark</title>
-    <g:description>T8 Ultra Dark. Från 14 139 kr/mån. Miltal: 1 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: XLP06T. Kontakta oss för mer information.</g:description>
-    <description>T8 Ultra Dark. Från 14 139 kr/mån. Miltal: 1 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: XLP06T. Kontakta oss för mer information.</description>
-    <g:link>https://borasbil.se/bilar/volvo-xc90-xlp06t</g:link>
-    <link>https://borasbil.se/bilar/volvo-xc90-xlp06t</link>
-    <url>https://borasbil.se/bilar/volvo-xc90-xlp06t</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/b8a5111f-8762-440f-92fe-890ec4205dad?format=jpeg&amp;w=800</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/b8a5111f-8762-440f-92fe-890ec4205dad?format=jpeg&amp;w=800</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>XC90</model>
-    <year>2026</year>
-    <mileage>
-      <value>10</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>SUV</body_style>
-    <fuel_type>Bensin+El</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>899000 SEK</g:price>
-    <price>899000 SEK</price>
-    <sale_price>899000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -11153,8 +11065,8 @@
     <vehicle_registration_plate>WCZ27D</vehicle_registration_plate>
     <g:title>Lynk &amp; Co 08 200km</g:title>
     <title>Lynk &amp; Co 08 200km</title>
-    <g:description>200km. Från 9 437 kr/mån. Miltal: 1 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: WCZ27D. Kontakta oss för mer information.</g:description>
-    <description>200km. Från 9 437 kr/mån. Miltal: 1 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: WCZ27D. Kontakta oss för mer information.</description>
+    <g:description>200km. Från 8 320 kr/mån. Miltal: 1 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: WCZ27D. Kontakta oss för mer information.</g:description>
+    <description>200km. Från 8 320 kr/mån. Miltal: 1 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: WCZ27D. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/lynk-co-08-phev-wcz27d</g:link>
     <link>https://borasbil.se/bilar/lynk-co-08-phev-wcz27d</link>
     <url>https://borasbil.se/bilar/lynk-co-08-phev-wcz27d</url>
@@ -11175,9 +11087,9 @@
     <body_style>Sedan</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>599995 SEK</g:price>
-    <price>599995 SEK</price>
-    <sale_price>599995 SEK</sale_price>
+    <g:price>529000 SEK</g:price>
+    <price>529000 SEK</price>
+    <sale_price>529000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
