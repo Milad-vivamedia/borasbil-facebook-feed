@@ -5,6 +5,94 @@
     <link>https://borasbil.se</link>
     <description>Borås Bil Vehicle Inventory</description>
     <item>
+    <g:id>86c4fcb7-4dde-5b36-8e15-88bba1f07127</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>86c4fcb7-4dde-5b36-8e15-88bba1f07127</vehicle_id>
+    <vehicle_registration_plate>GJR03G</vehicle_registration_plate>
+    <g:title>Lynk &amp; Co 01 PHEV</g:title>
+    <title>Lynk &amp; Co 01 PHEV</title>
+    <g:description>PHEV. Från 6 118 kr/mån. Miltal: 2 018 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: GJR03G. Kontakta oss för mer information.</g:description>
+    <description>PHEV. Från 6 118 kr/mån. Miltal: 2 018 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: GJR03G. Kontakta oss för mer information.</description>
+    <g:link>https://borasbil.se/bilar/lynk-co-01-phev-gjr03g</g:link>
+    <link>https://borasbil.se/bilar/lynk-co-01-phev-gjr03g</link>
+    <url>https://borasbil.se/bilar/lynk-co-01-phev-gjr03g</url>
+    <g:brand>Lynk &amp; Co</g:brand>
+    <brand>Lynk &amp; Co</brand>
+    <make>Lynk &amp; Co</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/cd3222a7e3bd4d2e8b4190f5ac154f38/5071589366904a5d81d7cf6075439707?format=jpeg&amp;w=800</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/cd3222a7e3bd4d2e8b4190f5ac154f38/5071589366904a5d81d7cf6075439707?format=jpeg&amp;w=800</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>01</model>
+    <year>2025</year>
+    <mileage>
+      <value>20180</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Bensin+El</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>389000 SEK</g:price>
+    <price>389000 SEK</price>
+    <sale_price>389000 SEK</sale_price>
+    <address format="simple">
+      <component name="addr1">Bogesunds Bil Ulricehamn</component>
+      <component name="country">SE</component>
+    </address>
+    <dealer_id>c2d1288f-1959-4cbe-afd2-9e60608c9a6b</dealer_id>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    </item>
+    <item>
+    <g:id>73eab16f-8177-5d62-af8f-d48caf86a1b7</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>73eab16f-8177-5d62-af8f-d48caf86a1b7</vehicle_id>
+    <vehicle_registration_plate>CRA40K</vehicle_registration_plate>
+    <g:title>Volvo V60 Recharge T6 Core Edition</g:title>
+    <title>Volvo V60 Recharge T6 Core Edition</title>
+    <g:description>Recharge T6 Core Edition. Från 5 961 kr/mån. Miltal: 5 305 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: CRA40K. Kontakta oss för mer information.</g:description>
+    <description>Recharge T6 Core Edition. Från 5 961 kr/mån. Miltal: 5 305 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: CRA40K. Kontakta oss för mer information.</description>
+    <g:link>https://borasbil.se/bilar/volvo-v60-cra40k</g:link>
+    <link>https://borasbil.se/bilar/volvo-v60-cra40k</link>
+    <url>https://borasbil.se/bilar/volvo-v60-cra40k</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/37420bae70184056921d6d2f3dbf2e43/7cc6de08b1fc428d96c8b71053420998?format=jpeg&amp;w=800</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/37420bae70184056921d6d2f3dbf2e43/7cc6de08b1fc428d96c8b71053420998?format=jpeg&amp;w=800</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>V60</model>
+    <year>2024</year>
+    <mileage>
+      <value>53050</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Wagon</body_style>
+    <fuel_type>Bensin+El</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>379000 SEK</g:price>
+    <price>379000 SEK</price>
+    <sale_price>379000 SEK</sale_price>
+    <address format="simple">
+      <component name="addr1">Kinna Bil</component>
+      <component name="country">SE</component>
+    </address>
+    <dealer_id>0acea758-e5c9-412b-933a-8cd3c8e269f3</dealer_id>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    </item>
+    <item>
     <g:id>e56c6f52-afc9-5b01-80fd-247d649daa44</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -1639,8 +1727,8 @@
     <vehicle_registration_plate>TSE90B</vehicle_registration_plate>
     <g:title>Volvo XC60 T6 AWD II Ultra Black Edt</g:title>
     <title>Volvo XC60 T6 AWD II Ultra Black Edt</title>
-    <g:description>T6 AWD II Ultra Black Edt. Från 13 353 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: TSE90B. Kontakta oss för mer information.</g:description>
-    <description>T6 AWD II Ultra Black Edt. Från 13 353 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: TSE90B. Kontakta oss för mer information.</description>
+    <g:description>T6 AWD II Ultra Black Edt. Från 13 353 kr/mån. Miltal: 100 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: TSE90B. Kontakta oss för mer information.</g:description>
+    <description>T6 AWD II Ultra Black Edt. Från 13 353 kr/mån. Miltal: 100 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: TSE90B. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc60-tse90b</g:link>
     <link>https://borasbil.se/bilar/volvo-xc60-tse90b</link>
     <url>https://borasbil.se/bilar/volvo-xc60-tse90b</url>
@@ -1654,6 +1742,10 @@
     </image>
     <model>XC60</model>
     <year>2027</year>
+    <mileage>
+      <value>1000</value>
+      <unit>KM</unit>
+    </mileage>
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
@@ -2243,9 +2335,9 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/8a5c51c3fd294a6ebd322b96658ad93f/7b4a0c1871b1453f807d1db91d0f7da0?format=jpeg&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/44c5f57cf5114623b307c86f6aa1a61a/e15e76268fe6452da58ebc8f8114a760?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/8a5c51c3fd294a6ebd322b96658ad93f/7b4a0c1871b1453f807d1db91d0f7da0?format=jpeg&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/44c5f57cf5114623b307c86f6aa1a61a/e15e76268fe6452da58ebc8f8114a760?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>EX90</model>
@@ -2363,8 +2455,8 @@
     <vehicle_registration_plate>UXY62L</vehicle_registration_plate>
     <g:title>Volvo XC90 Recharge T8II Ulti D Edt</g:title>
     <title>Volvo XC90 Recharge T8II Ulti D Edt</title>
-    <g:description>Recharge T8II Ulti D Edt. Från 10 679 kr/mån. Miltal: 6 303 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: UXY62L. Kontakta oss för mer information.</g:description>
-    <description>Recharge T8II Ulti D Edt. Från 10 679 kr/mån. Miltal: 6 303 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: UXY62L. Kontakta oss för mer information.</description>
+    <g:description>Recharge T8II Ulti D Edt. Från 10 522 kr/mån. Miltal: 6 303 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: UXY62L. Kontakta oss för mer information.</g:description>
+    <description>Recharge T8II Ulti D Edt. Från 10 522 kr/mån. Miltal: 6 303 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: UXY62L. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc90-uxy62l</g:link>
     <link>https://borasbil.se/bilar/volvo-xc90-uxy62l</link>
     <url>https://borasbil.se/bilar/volvo-xc90-uxy62l</url>
@@ -2385,9 +2477,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>679000 SEK</g:price>
-    <price>679000 SEK</price>
-    <sale_price>679000 SEK</sale_price>
+    <g:price>669000 SEK</g:price>
+    <price>669000 SEK</price>
+    <sale_price>669000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -3347,8 +3439,8 @@
     <vehicle_registration_plate>LTJ64J</vehicle_registration_plate>
     <g:title>Peugeot 3008 GT Edition PT 130 A</g:title>
     <title>Peugeot 3008 GT Edition PT 130 A</title>
-    <g:description>GT Edition PT 130 A. Från 2 658 kr/mån. Miltal: 10 098 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Reg.nr: LTJ64J. Kontakta oss för mer information.</g:description>
-    <description>GT Edition PT 130 A. Från 2 658 kr/mån. Miltal: 10 098 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Reg.nr: LTJ64J. Kontakta oss för mer information.</description>
+    <g:description>GT Edition PT 130 A. Från 2 501 kr/mån. Miltal: 10 098 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Reg.nr: LTJ64J. Kontakta oss för mer information.</g:description>
+    <description>GT Edition PT 130 A. Från 2 501 kr/mån. Miltal: 10 098 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Reg.nr: LTJ64J. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/peugeot-3008-ltj64j</g:link>
     <link>https://borasbil.se/bilar/peugeot-3008-ltj64j</link>
     <url>https://borasbil.se/bilar/peugeot-3008-ltj64j</url>
@@ -3369,9 +3461,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Gasoline</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>169000 SEK</g:price>
-    <price>169000 SEK</price>
-    <sale_price>169000 SEK</sale_price>
+    <g:price>159000 SEK</g:price>
+    <price>159000 SEK</price>
+    <sale_price>159000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -3479,8 +3571,8 @@
     <vehicle_registration_plate>KBX26X</vehicle_registration_plate>
     <g:title>Volvo XC60 Recharge T6 Core Bright</g:title>
     <title>Volvo XC60 Recharge T6 Core Bright</title>
-    <g:description>Recharge T6 Core Bright. Från 5 961 kr/mån. Miltal: 12 161 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: KBX26X. Kontakta oss för mer information.</g:description>
-    <description>Recharge T6 Core Bright. Från 5 961 kr/mån. Miltal: 12 161 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: KBX26X. Kontakta oss för mer information.</description>
+    <g:description>Recharge T6 Core Bright. Från 5 804 kr/mån. Miltal: 12 161 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: KBX26X. Kontakta oss för mer information.</g:description>
+    <description>Recharge T6 Core Bright. Från 5 804 kr/mån. Miltal: 12 161 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: KBX26X. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc60-kbx26x</g:link>
     <link>https://borasbil.se/bilar/volvo-xc60-kbx26x</link>
     <url>https://borasbil.se/bilar/volvo-xc60-kbx26x</url>
@@ -3501,9 +3593,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>379000 SEK</g:price>
-    <price>379000 SEK</price>
-    <sale_price>379000 SEK</sale_price>
+    <g:price>369000 SEK</g:price>
+    <price>369000 SEK</price>
+    <sale_price>369000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -4795,9 +4887,9 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/13a483dcb7f94297bca52d8fe0c3dd3a/38b46dbd1d8f4bf492aea50efd66db77?format=jpeg&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/f8eb04c76a324bea8e081c12918851bd/357479e577724a12ac293e910f2bf7c0?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/13a483dcb7f94297bca52d8fe0c3dd3a/38b46dbd1d8f4bf492aea50efd66db77?format=jpeg&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/f8eb04c76a324bea8e081c12918851bd/357479e577724a12ac293e910f2bf7c0?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>XC40</model>
@@ -5407,9 +5499,9 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/5c24de8fc35941b4b2d0c03e962d28a0/399e5b308009428e84c7912986fc1aed?format=jpeg&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/0e3b9e8b489f4869b4ea39a97c994ff6/d549eb4f88e54e17a18aa0dfcb5d27db?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/5c24de8fc35941b4b2d0c03e962d28a0/399e5b308009428e84c7912986fc1aed?format=jpeg&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/0e3b9e8b489f4869b4ea39a97c994ff6/d549eb4f88e54e17a18aa0dfcb5d27db?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>XC40</model>
@@ -5487,8 +5579,8 @@
     <vehicle_registration_plate>JAD533</vehicle_registration_plate>
     <g:title>Volvo XC40 B4 FWD Bensin Plus Dark</g:title>
     <title>Volvo XC40 B4 FWD Bensin Plus Dark</title>
-    <g:description>B4 FWD Bensin Plus Dark. Från 5 646 kr/mån. Miltal: 4 311 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: JAD533. Kontakta oss för mer information.</g:description>
-    <description>B4 FWD Bensin Plus Dark. Från 5 646 kr/mån. Miltal: 4 311 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: JAD533. Kontakta oss för mer information.</description>
+    <g:description>B4 FWD Bensin Plus Dark. Från 5 489 kr/mån. Miltal: 4 311 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: JAD533. Kontakta oss för mer information.</g:description>
+    <description>B4 FWD Bensin Plus Dark. Från 5 489 kr/mån. Miltal: 4 311 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: JAD533. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc40-jad533</g:link>
     <link>https://borasbil.se/bilar/volvo-xc40-jad533</link>
     <url>https://borasbil.se/bilar/volvo-xc40-jad533</url>
@@ -5509,9 +5601,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Gasoline</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>359000 SEK</g:price>
-    <price>359000 SEK</price>
-    <sale_price>359000 SEK</sale_price>
+    <g:price>349000 SEK</g:price>
+    <price>349000 SEK</price>
+    <sale_price>349000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Bogesunds Bil Ulricehamn</component>
       <component name="country">SE</component>
@@ -6226,8 +6318,8 @@
     <vehicle_registration_plate>ZOM541</vehicle_registration_plate>
     <g:title>Volvo V90 B4 Bensin Plus Bright</g:title>
     <title>Volvo V90 B4 Bensin Plus Bright</title>
-    <g:description>B4 Bensin Plus Bright. Från 6 275 kr/mån. Miltal: 2 126 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: ZOM541. Kontakta oss för mer information.</g:description>
-    <description>B4 Bensin Plus Bright. Från 6 275 kr/mån. Miltal: 2 126 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: ZOM541. Kontakta oss för mer information.</description>
+    <g:description>B4 Bensin Plus Bright. Från 6 118 kr/mån. Miltal: 2 126 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: ZOM541. Kontakta oss för mer information.</g:description>
+    <description>B4 Bensin Plus Bright. Från 6 118 kr/mån. Miltal: 2 126 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: ZOM541. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-v90-zom541</g:link>
     <link>https://borasbil.se/bilar/volvo-v90-zom541</link>
     <url>https://borasbil.se/bilar/volvo-v90-zom541</url>
@@ -6248,9 +6340,9 @@
     <body_style>Wagon</body_style>
     <fuel_type>Gasoline</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>399000 SEK</g:price>
-    <price>399000 SEK</price>
-    <sale_price>399000 SEK</sale_price>
+    <g:price>389000 SEK</g:price>
+    <price>389000 SEK</price>
+    <sale_price>389000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -6270,8 +6362,8 @@
     <vehicle_registration_plate>JAN32A</vehicle_registration_plate>
     <g:title>Volvo V60 Recharge T6 Core Bright</g:title>
     <title>Volvo V60 Recharge T6 Core Bright</title>
-    <g:description>Recharge T6 Core Bright. Från 6 590 kr/mån. Miltal: 1 150 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: JAN32A. Kontakta oss för mer information.</g:description>
-    <description>Recharge T6 Core Bright. Från 6 590 kr/mån. Miltal: 1 150 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: JAN32A. Kontakta oss för mer information.</description>
+    <g:description>Recharge T6 Core Bright. Från 6 433 kr/mån. Miltal: 1 150 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: JAN32A. Kontakta oss för mer information.</g:description>
+    <description>Recharge T6 Core Bright. Från 6 433 kr/mån. Miltal: 1 150 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: JAN32A. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-v60-jan32a</g:link>
     <link>https://borasbil.se/bilar/volvo-v60-jan32a</link>
     <url>https://borasbil.se/bilar/volvo-v60-jan32a</url>
@@ -6292,9 +6384,9 @@
     <body_style>Wagon</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>419000 SEK</g:price>
-    <price>419000 SEK</price>
-    <sale_price>419000 SEK</sale_price>
+    <g:price>409000 SEK</g:price>
+    <price>409000 SEK</price>
+    <sale_price>409000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Kinna Bil</component>
       <component name="country">SE</component>
@@ -6886,8 +6978,8 @@
     <vehicle_registration_plate>ONW06W</vehicle_registration_plate>
     <g:title>Volvo EC40 Twin M Perf UltraBlack SE</g:title>
     <title>Volvo EC40 Twin M Perf UltraBlack SE</title>
-    <g:description>Twin M Perf UltraBlack SE. Från 9 578 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: ONW06W. Kontakta oss för mer information.</g:description>
-    <description>Twin M Perf UltraBlack SE. Från 9 578 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: ONW06W. Kontakta oss för mer information.</description>
+    <g:description>Twin M Perf UltraBlack SE. Från 9 421 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: ONW06W. Kontakta oss för mer information.</g:description>
+    <description>Twin M Perf UltraBlack SE. Från 9 421 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: ONW06W. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-ec40-twin-motor-performance-onw06w</g:link>
     <link>https://borasbil.se/bilar/volvo-ec40-twin-motor-performance-onw06w</link>
     <url>https://borasbil.se/bilar/volvo-ec40-twin-motor-performance-onw06w</url>
@@ -6904,9 +6996,9 @@
     <body_style>Sedan</body_style>
     <fuel_type>Electric</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>609000 SEK</g:price>
-    <price>609000 SEK</price>
-    <sale_price>609000 SEK</sale_price>
+    <g:price>599000 SEK</g:price>
+    <price>599000 SEK</price>
+    <sale_price>599000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -7846,8 +7938,8 @@
     <vehicle_registration_plate>LEN11N</vehicle_registration_plate>
     <g:title>Volvo V90 Recharge T6 Core Edt</g:title>
     <title>Volvo V90 Recharge T6 Core Edt</title>
-    <g:description>Recharge T6 Core Edt. Från 5 017 kr/mån. Miltal: 13 336 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LEN11N. Kontakta oss för mer information.</g:description>
-    <description>Recharge T6 Core Edt. Från 5 017 kr/mån. Miltal: 13 336 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LEN11N. Kontakta oss för mer information.</description>
+    <g:description>Recharge T6 Core Edt. Från 4 954 kr/mån. Miltal: 13 336 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LEN11N. Kontakta oss för mer information.</g:description>
+    <description>Recharge T6 Core Edt. Från 4 954 kr/mån. Miltal: 13 336 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LEN11N. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-v90-len11n</g:link>
     <link>https://borasbil.se/bilar/volvo-v90-len11n</link>
     <url>https://borasbil.se/bilar/volvo-v90-len11n</url>
@@ -7868,9 +7960,9 @@
     <body_style>Wagon</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>319000 SEK</g:price>
-    <price>319000 SEK</price>
-    <sale_price>319000 SEK</sale_price>
+    <g:price>315000 SEK</g:price>
+    <price>315000 SEK</price>
+    <sale_price>315000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Bogesunds Bil Ulricehamn</component>
       <component name="country">SE</component>
@@ -8066,8 +8158,8 @@
     <vehicle_registration_plate>FNO737</vehicle_registration_plate>
     <g:title>Volvo XC40 T2 FWD Momentum</g:title>
     <title>Volvo XC40 T2 FWD Momentum</title>
-    <g:description>T2 FWD Momentum. Från 3 759 kr/mån. Miltal: 8 615 mil. Årsmodell: 2021. Växellåda: Manuell. Bränsle: Bensin. Reg.nr: FNO737. Kontakta oss för mer information.</g:description>
-    <description>T2 FWD Momentum. Från 3 759 kr/mån. Miltal: 8 615 mil. Årsmodell: 2021. Växellåda: Manuell. Bränsle: Bensin. Reg.nr: FNO737. Kontakta oss för mer information.</description>
+    <g:description>T2 FWD Momentum. Från 3 602 kr/mån. Miltal: 8 615 mil. Årsmodell: 2021. Växellåda: Manuell. Bränsle: Bensin. Reg.nr: FNO737. Kontakta oss för mer information.</g:description>
+    <description>T2 FWD Momentum. Från 3 602 kr/mån. Miltal: 8 615 mil. Årsmodell: 2021. Växellåda: Manuell. Bränsle: Bensin. Reg.nr: FNO737. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc40-fno737</g:link>
     <link>https://borasbil.se/bilar/volvo-xc40-fno737</link>
     <url>https://borasbil.se/bilar/volvo-xc40-fno737</url>
@@ -8088,9 +8180,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Gasoline</fuel_type>
     <transmission>Manual</transmission>
-    <g:price>239000 SEK</g:price>
-    <price>239000 SEK</price>
-    <sale_price>239000 SEK</sale_price>
+    <g:price>229000 SEK</g:price>
+    <price>229000 SEK</price>
+    <sale_price>229000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Bogesunds Bil Ulricehamn</component>
       <component name="country">SE</component>
@@ -8814,8 +8906,8 @@
     <vehicle_registration_plate>APD54L</vehicle_registration_plate>
     <g:title>Volvo XC90 Recharge T8 Ultima Bright</g:title>
     <title>Volvo XC90 Recharge T8 Ultima Bright</title>
-    <g:description>Recharge T8 Ultima Bright. Från 9 578 kr/mån. Miltal: 9 872 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: APD54L. Kontakta oss för mer information.</g:description>
-    <description>Recharge T8 Ultima Bright. Från 9 578 kr/mån. Miltal: 9 872 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: APD54L. Kontakta oss för mer information.</description>
+    <g:description>Recharge T8 Ultima Bright. Från 9 421 kr/mån. Miltal: 9 872 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: APD54L. Kontakta oss för mer information.</g:description>
+    <description>Recharge T8 Ultima Bright. Från 9 421 kr/mån. Miltal: 9 872 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: APD54L. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc90-apd54l</g:link>
     <link>https://borasbil.se/bilar/volvo-xc90-apd54l</link>
     <url>https://borasbil.se/bilar/volvo-xc90-apd54l</url>
@@ -8836,9 +8928,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>609000 SEK</g:price>
-    <price>609000 SEK</price>
-    <sale_price>609000 SEK</sale_price>
+    <g:price>599000 SEK</g:price>
+    <price>599000 SEK</price>
+    <sale_price>599000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Bogesunds Bil Ulricehamn</component>
       <component name="country">SE</component>
@@ -9158,8 +9250,8 @@
     <vehicle_registration_plate>OYF13E</vehicle_registration_plate>
     <g:title>Volvo XC90 Recharge T8 Ultima Dark</g:title>
     <title>Volvo XC90 Recharge T8 Ultima Dark</title>
-    <g:description>Recharge T8 Ultima Dark. Från 8 320 kr/mån. Miltal: 14 109 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: OYF13E. Kontakta oss för mer information.</g:description>
-    <description>Recharge T8 Ultima Dark. Från 8 320 kr/mån. Miltal: 14 109 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: OYF13E. Kontakta oss för mer information.</description>
+    <g:description>Recharge T8 Ultima Dark. Från 8 163 kr/mån. Miltal: 14 109 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: OYF13E. Kontakta oss för mer information.</g:description>
+    <description>Recharge T8 Ultima Dark. Från 8 163 kr/mån. Miltal: 14 109 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: OYF13E. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc90-oyf13e</g:link>
     <link>https://borasbil.se/bilar/volvo-xc90-oyf13e</link>
     <url>https://borasbil.se/bilar/volvo-xc90-oyf13e</url>
@@ -9180,9 +9272,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>529000 SEK</g:price>
-    <price>529000 SEK</price>
-    <sale_price>529000 SEK</sale_price>
+    <g:price>519000 SEK</g:price>
+    <price>519000 SEK</price>
+    <sale_price>519000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Bogesunds Bil Ulricehamn</component>
       <component name="country">SE</component>
@@ -9202,8 +9294,8 @@
     <vehicle_registration_plate>DDP07L</vehicle_registration_plate>
     <g:title>Citroën C4 SHINE Pure Tech 130 A</g:title>
     <title>Citroën C4 SHINE Pure Tech 130 A</title>
-    <g:description>SHINE Pure Tech 130 A. Från 2 815 kr/mån. Miltal: 4 041 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: DDP07L. Kontakta oss för mer information.</g:description>
-    <description>SHINE Pure Tech 130 A. Från 2 815 kr/mån. Miltal: 4 041 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: DDP07L. Kontakta oss för mer information.</description>
+    <g:description>SHINE Pure Tech 130 A. Från 2 658 kr/mån. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: DDP07L. Kontakta oss för mer information.</g:description>
+    <description>SHINE Pure Tech 130 A. Från 2 658 kr/mån. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin. Reg.nr: DDP07L. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/citroen-c4-ddp07l</g:link>
     <link>https://borasbil.se/bilar/citroen-c4-ddp07l</link>
     <url>https://borasbil.se/bilar/citroen-c4-ddp07l</url>
@@ -9217,16 +9309,12 @@
     </image>
     <model>C4</model>
     <year>2024</year>
-    <mileage>
-      <value>40410</value>
-      <unit>KM</unit>
-    </mileage>
     <body_style>Sedan</body_style>
     <fuel_type>Gasoline</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>179000 SEK</g:price>
-    <price>179000 SEK</price>
-    <sale_price>179000 SEK</sale_price>
+    <g:price>169000 SEK</g:price>
+    <price>169000 SEK</price>
+    <sale_price>169000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -9414,8 +9502,8 @@
     <vehicle_registration_plate>KWA86K</vehicle_registration_plate>
     <g:title>Peugeot 208 Style Hybrid 110 A</g:title>
     <title>Peugeot 208 Style Hybrid 110 A</title>
-    <g:description>Style Hybrid 110 A. Från 2 973 kr/mån. Miltal: 2 428 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: KWA86K. Kontakta oss för mer information.</g:description>
-    <description>Style Hybrid 110 A. Från 2 973 kr/mån. Miltal: 2 428 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: KWA86K. Kontakta oss för mer information.</description>
+    <g:description>Style Hybrid 110 A. Från 2 815 kr/mån. Miltal: 2 428 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: KWA86K. Kontakta oss för mer information.</g:description>
+    <description>Style Hybrid 110 A. Från 2 815 kr/mån. Miltal: 2 428 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: KWA86K. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/peugeot-208-hybrid-100-kwa86k</g:link>
     <link>https://borasbil.se/bilar/peugeot-208-hybrid-100-kwa86k</link>
     <url>https://borasbil.se/bilar/peugeot-208-hybrid-100-kwa86k</url>
@@ -9436,9 +9524,9 @@
     <body_style>Sedan</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>189000 SEK</g:price>
-    <price>189000 SEK</price>
-    <sale_price>189000 SEK</sale_price>
+    <g:price>179000 SEK</g:price>
+    <price>179000 SEK</price>
+    <sale_price>179000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -9458,8 +9546,8 @@
     <vehicle_registration_plate>JBG69K</vehicle_registration_plate>
     <g:title>Peugeot 208 Style Hybrid 110 A</g:title>
     <title>Peugeot 208 Style Hybrid 110 A</title>
-    <g:description>Style Hybrid 110 A. Från 2 973 kr/mån. Miltal: 3 197 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: JBG69K. Kontakta oss för mer information.</g:description>
-    <description>Style Hybrid 110 A. Från 2 973 kr/mån. Miltal: 3 197 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: JBG69K. Kontakta oss för mer information.</description>
+    <g:description>Style Hybrid 110 A. Från 2 815 kr/mån. Miltal: 3 197 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: JBG69K. Kontakta oss för mer information.</g:description>
+    <description>Style Hybrid 110 A. Från 2 815 kr/mån. Miltal: 3 197 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: JBG69K. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/peugeot-208-hybrid-100-jbg69k</g:link>
     <link>https://borasbil.se/bilar/peugeot-208-hybrid-100-jbg69k</link>
     <url>https://borasbil.se/bilar/peugeot-208-hybrid-100-jbg69k</url>
@@ -9480,9 +9568,9 @@
     <body_style>Sedan</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>189000 SEK</g:price>
-    <price>189000 SEK</price>
-    <sale_price>189000 SEK</sale_price>
+    <g:price>179000 SEK</g:price>
+    <price>179000 SEK</price>
+    <sale_price>179000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -10018,8 +10106,8 @@
     <vehicle_registration_plate>AKZ64R</vehicle_registration_plate>
     <g:title>Volvo V60 Recharge T6 Core Bright</g:title>
     <title>Volvo V60 Recharge T6 Core Bright</title>
-    <g:description>Recharge T6 Core Bright. Från 5 804 kr/mån. Miltal: 6 504 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: AKZ64R. Kontakta oss för mer information.</g:description>
-    <description>Recharge T6 Core Bright. Från 5 804 kr/mån. Miltal: 6 504 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: AKZ64R. Kontakta oss för mer information.</description>
+    <g:description>Recharge T6 Core Bright. Från 5 646 kr/mån. Miltal: 6 504 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: AKZ64R. Kontakta oss för mer information.</g:description>
+    <description>Recharge T6 Core Bright. Från 5 646 kr/mån. Miltal: 6 504 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: AKZ64R. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-v60-akz64r</g:link>
     <link>https://borasbil.se/bilar/volvo-v60-akz64r</link>
     <url>https://borasbil.se/bilar/volvo-v60-akz64r</url>
@@ -10040,9 +10128,9 @@
     <body_style>Wagon</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>369000 SEK</g:price>
-    <price>369000 SEK</price>
-    <sale_price>369000 SEK</sale_price>
+    <g:price>359000 SEK</g:price>
+    <price>359000 SEK</price>
+    <sale_price>359000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -10370,8 +10458,8 @@
     <vehicle_registration_plate>APD27X</vehicle_registration_plate>
     <g:title>Peugeot 308 FL Allure Hybrid 145 A</g:title>
     <title>Peugeot 308 FL Allure Hybrid 145 A</title>
-    <g:description>FL Allure Hybrid 145 A. Från 3 916 kr/mån. Miltal: 4 366 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: APD27X. Kontakta oss för mer information.</g:description>
-    <description>FL Allure Hybrid 145 A. Från 3 916 kr/mån. Miltal: 4 366 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: APD27X. Kontakta oss för mer information.</description>
+    <g:description>FL Allure Hybrid 145 A. Från 3 759 kr/mån. Miltal: 4 366 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: APD27X. Kontakta oss för mer information.</g:description>
+    <description>FL Allure Hybrid 145 A. Från 3 759 kr/mån. Miltal: 4 366 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: APD27X. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/peugeot-308-sw-hybrid-145-apd27x</g:link>
     <link>https://borasbil.se/bilar/peugeot-308-sw-hybrid-145-apd27x</link>
     <url>https://borasbil.se/bilar/peugeot-308-sw-hybrid-145-apd27x</url>
@@ -10392,9 +10480,9 @@
     <body_style>Sedan</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>249000 SEK</g:price>
-    <price>249000 SEK</price>
-    <sale_price>249000 SEK</sale_price>
+    <g:price>239000 SEK</g:price>
+    <price>239000 SEK</price>
+    <sale_price>239000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -10806,8 +10894,8 @@
     <vehicle_registration_plate>MCD393</vehicle_registration_plate>
     <g:title>Peugeot 3008 GT Edition PT 130 A</g:title>
     <title>Peugeot 3008 GT Edition PT 130 A</title>
-    <g:description>GT Edition PT 130 A. Från 2 658 kr/mån. Miltal: 11 161 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Reg.nr: MCD393. Kontakta oss för mer information.</g:description>
-    <description>GT Edition PT 130 A. Från 2 658 kr/mån. Miltal: 11 161 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Reg.nr: MCD393. Kontakta oss för mer information.</description>
+    <g:description>GT Edition PT 130 A. Från 2 501 kr/mån. Miltal: 11 161 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Reg.nr: MCD393. Kontakta oss för mer information.</g:description>
+    <description>GT Edition PT 130 A. Från 2 501 kr/mån. Miltal: 11 161 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin. Reg.nr: MCD393. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/peugeot-3008-mcd393</g:link>
     <link>https://borasbil.se/bilar/peugeot-3008-mcd393</link>
     <url>https://borasbil.se/bilar/peugeot-3008-mcd393</url>
@@ -10828,9 +10916,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Gasoline</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>169000 SEK</g:price>
-    <price>169000 SEK</price>
-    <sale_price>169000 SEK</sale_price>
+    <g:price>159000 SEK</g:price>
+    <price>159000 SEK</price>
+    <sale_price>159000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Kinna Bil</component>
       <component name="country">SE</component>
@@ -11102,8 +11190,8 @@
     <vehicle_registration_plate>JGX70L</vehicle_registration_plate>
     <g:title>Peugeot 5008 GT Edition BHDi 130 A</g:title>
     <title>Peugeot 5008 GT Edition BHDi 130 A</title>
-    <g:description>GT Edition BHDi 130 A. Från 3 444 kr/mån. Miltal: 14 879 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: Diesel. Reg.nr: JGX70L. Kontakta oss för mer information.</g:description>
-    <description>GT Edition BHDi 130 A. Från 3 444 kr/mån. Miltal: 14 879 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: Diesel. Reg.nr: JGX70L. Kontakta oss för mer information.</description>
+    <g:description>GT Edition BHDi 130 A. Från 3 287 kr/mån. Miltal: 14 879 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: Diesel. Reg.nr: JGX70L. Kontakta oss för mer information.</g:description>
+    <description>GT Edition BHDi 130 A. Från 3 287 kr/mån. Miltal: 14 879 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: Diesel. Reg.nr: JGX70L. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/peugeot-5008-jgx70l</g:link>
     <link>https://borasbil.se/bilar/peugeot-5008-jgx70l</link>
     <url>https://borasbil.se/bilar/peugeot-5008-jgx70l</url>
@@ -11124,9 +11212,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Diesel</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>219000 SEK</g:price>
-    <price>219000 SEK</price>
-    <sale_price>219000 SEK</sale_price>
+    <g:price>209000 SEK</g:price>
+    <price>209000 SEK</price>
+    <sale_price>209000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Kinna Bil</component>
       <component name="country">SE</component>
@@ -11418,9 +11506,9 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/07bf9be020b543a79f84127841d5c125/14351966baa44961bf784d8a717324dd?format=jpeg&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/0824113f642a44b49cd282df8bc61eab/465787632ef746238a6323e61c3d5d90?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/07bf9be020b543a79f84127841d5c125/14351966baa44961bf784d8a717324dd?format=jpeg&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/0824113f642a44b49cd282df8bc61eab/465787632ef746238a6323e61c3d5d90?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>V60</model>
@@ -11662,8 +11750,8 @@
     <vehicle_registration_plate>FRA14G</vehicle_registration_plate>
     <g:title>Volvo V90 Recharge T6 Ultima Dark</g:title>
     <title>Volvo V90 Recharge T6 Ultima Dark</title>
-    <g:description>Recharge T6 Ultima Dark. Från 6 275 kr/mån. Miltal: 12 211 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: FRA14G. Kontakta oss för mer information.</g:description>
-    <description>Recharge T6 Ultima Dark. Från 6 275 kr/mån. Miltal: 12 211 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: FRA14G. Kontakta oss för mer information.</description>
+    <g:description>Recharge T6 Ultima Dark. Från 6 118 kr/mån. Miltal: 12 211 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: FRA14G. Kontakta oss för mer information.</g:description>
+    <description>Recharge T6 Ultima Dark. Från 6 118 kr/mån. Miltal: 12 211 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: FRA14G. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-v90-fra14g</g:link>
     <link>https://borasbil.se/bilar/volvo-v90-fra14g</link>
     <url>https://borasbil.se/bilar/volvo-v90-fra14g</url>
@@ -11684,9 +11772,9 @@
     <body_style>Wagon</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>399000 SEK</g:price>
-    <price>399000 SEK</price>
-    <sale_price>399000 SEK</sale_price>
+    <g:price>389000 SEK</g:price>
+    <price>389000 SEK</price>
+    <sale_price>389000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Kinna Bil</component>
       <component name="country">SE</component>
@@ -11794,8 +11882,8 @@
     <vehicle_registration_plate>PLB44L</vehicle_registration_plate>
     <g:title>Volvo EX30 Single M Ext Range Core</g:title>
     <title>Volvo EX30 Single M Ext Range Core</title>
-    <g:description>Single M Ext Range Core. Från 5 489 kr/mån. Miltal: 4 404 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: El. Reg.nr: PLB44L. Kontakta oss för mer information.</g:description>
-    <description>Single M Ext Range Core. Från 5 489 kr/mån. Miltal: 4 404 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: El. Reg.nr: PLB44L. Kontakta oss för mer information.</description>
+    <g:description>Single M Ext Range Core. Från 5 332 kr/mån. Miltal: 4 404 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: El. Reg.nr: PLB44L. Kontakta oss för mer information.</g:description>
+    <description>Single M Ext Range Core. Från 5 332 kr/mån. Miltal: 4 404 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: El. Reg.nr: PLB44L. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-ex30-single-motor-extended-range-plb44l</g:link>
     <link>https://borasbil.se/bilar/volvo-ex30-single-motor-extended-range-plb44l</link>
     <url>https://borasbil.se/bilar/volvo-ex30-single-motor-extended-range-plb44l</url>
@@ -11816,9 +11904,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Electric</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>349000 SEK</g:price>
-    <price>349000 SEK</price>
-    <sale_price>349000 SEK</sale_price>
+    <g:price>339000 SEK</g:price>
+    <price>339000 SEK</price>
+    <sale_price>339000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -11882,8 +11970,8 @@
     <vehicle_registration_plate>LCL75R</vehicle_registration_plate>
     <g:title>Volvo XC60 T6 Plus Dark Edition</g:title>
     <title>Volvo XC60 T6 Plus Dark Edition</title>
-    <g:description>T6 Plus Dark Edition. Från 8 006 kr/mån. Miltal: 3 923 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LCL75R. Kontakta oss för mer information.</g:description>
-    <description>T6 Plus Dark Edition. Från 8 006 kr/mån. Miltal: 3 923 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LCL75R. Kontakta oss för mer information.</description>
+    <g:description>T6 Plus Dark Edition. Från 7 848 kr/mån. Miltal: 3 923 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LCL75R. Kontakta oss för mer information.</g:description>
+    <description>T6 Plus Dark Edition. Från 7 848 kr/mån. Miltal: 3 923 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LCL75R. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc60-lcl75r</g:link>
     <link>https://borasbil.se/bilar/volvo-xc60-lcl75r</link>
     <url>https://borasbil.se/bilar/volvo-xc60-lcl75r</url>
@@ -11904,9 +11992,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>509000 SEK</g:price>
-    <price>509000 SEK</price>
-    <sale_price>509000 SEK</sale_price>
+    <g:price>499000 SEK</g:price>
+    <price>499000 SEK</price>
+    <sale_price>499000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -12842,8 +12930,8 @@
     <vehicle_registration_plate>TJX98U</vehicle_registration_plate>
     <g:title>Volvo V90 B4 AWD Diesel Core</g:title>
     <title>Volvo V90 B4 AWD Diesel Core</title>
-    <g:description>B4 AWD Diesel Core. Från 6 905 kr/mån. Miltal: 8 500 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Diesel. Reg.nr: TJX98U. Kontakta oss för mer information.</g:description>
-    <description>B4 AWD Diesel Core. Från 6 905 kr/mån. Miltal: 8 500 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Diesel. Reg.nr: TJX98U. Kontakta oss för mer information.</description>
+    <g:description>B4 AWD Diesel Core. Från 6 747 kr/mån. Miltal: 8 500 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Diesel. Reg.nr: TJX98U. Kontakta oss för mer information.</g:description>
+    <description>B4 AWD Diesel Core. Från 6 747 kr/mån. Miltal: 8 500 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Diesel. Reg.nr: TJX98U. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-v90-cross-country-tjx98u</g:link>
     <link>https://borasbil.se/bilar/volvo-v90-cross-country-tjx98u</link>
     <url>https://borasbil.se/bilar/volvo-v90-cross-country-tjx98u</url>
@@ -12864,9 +12952,9 @@
     <body_style>Wagon</body_style>
     <fuel_type>Diesel</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>439000 SEK</g:price>
-    <price>439000 SEK</price>
-    <sale_price>439000 SEK</sale_price>
+    <g:price>429000 SEK</g:price>
+    <price>429000 SEK</price>
+    <sale_price>429000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -14198,8 +14286,8 @@
     <vehicle_registration_plate>LCK38U</vehicle_registration_plate>
     <g:title>Volvo XC60 T6 Plus Bright Nordic Edt</g:title>
     <title>Volvo XC60 T6 Plus Bright Nordic Edt</title>
-    <g:description>T6 Plus Bright Nordic Edt. Från 9 500 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LCK38U. Kontakta oss för mer information.</g:description>
-    <description>T6 Plus Bright Nordic Edt. Från 9 500 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LCK38U. Kontakta oss för mer information.</description>
+    <g:description>T6 Plus Bright Nordic Edt. Från 9 421 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LCK38U. Kontakta oss för mer information.</g:description>
+    <description>T6 Plus Bright Nordic Edt. Från 9 421 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LCK38U. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc60-lck38u</g:link>
     <link>https://borasbil.se/bilar/volvo-xc60-lck38u</link>
     <url>https://borasbil.se/bilar/volvo-xc60-lck38u</url>
@@ -14216,9 +14304,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>604000 SEK</g:price>
-    <price>604000 SEK</price>
-    <sale_price>604000 SEK</sale_price>
+    <g:price>599000 SEK</g:price>
+    <price>599000 SEK</price>
+    <sale_price>599000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Kinna Bil</component>
       <component name="country">SE</component>
@@ -14898,8 +14986,8 @@
     <vehicle_registration_plate>ABL85K</vehicle_registration_plate>
     <g:title>Volvo XC60 T6 Plus Bright Nordic Edt</g:title>
     <title>Volvo XC60 T6 Plus Bright Nordic Edt</title>
-    <g:description>T6 Plus Bright Nordic Edt. Från 9 500 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: ABL85K. Kontakta oss för mer information.</g:description>
-    <description>T6 Plus Bright Nordic Edt. Från 9 500 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: ABL85K. Kontakta oss för mer information.</description>
+    <g:description>T6 Plus Bright Nordic Edt. Från 9 421 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: ABL85K. Kontakta oss för mer information.</g:description>
+    <description>T6 Plus Bright Nordic Edt. Från 9 421 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: ABL85K. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc60-abl85k</g:link>
     <link>https://borasbil.se/bilar/volvo-xc60-abl85k</link>
     <url>https://borasbil.se/bilar/volvo-xc60-abl85k</url>
@@ -14916,9 +15004,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>604000 SEK</g:price>
-    <price>604000 SEK</price>
-    <sale_price>604000 SEK</sale_price>
+    <g:price>599000 SEK</g:price>
+    <price>599000 SEK</price>
+    <sale_price>599000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -14938,8 +15026,8 @@
     <vehicle_registration_plate>NYK60L</vehicle_registration_plate>
     <g:title>Volvo XC60 T6 Plus Dark Nordic Edt</g:title>
     <title>Volvo XC60 T6 Plus Dark Nordic Edt</title>
-    <g:description>T6 Plus Dark Nordic Edt. Från 9 594 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: NYK60L. Kontakta oss för mer information.</g:description>
-    <description>T6 Plus Dark Nordic Edt. Från 9 594 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: NYK60L. Kontakta oss för mer information.</description>
+    <g:description>T6 Plus Dark Nordic Edt. Från 9 421 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: NYK60L. Kontakta oss för mer information.</g:description>
+    <description>T6 Plus Dark Nordic Edt. Från 9 421 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: NYK60L. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc60-nyk60l</g:link>
     <link>https://borasbil.se/bilar/volvo-xc60-nyk60l</link>
     <url>https://borasbil.se/bilar/volvo-xc60-nyk60l</url>
@@ -14956,9 +15044,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>610000 SEK</g:price>
-    <price>610000 SEK</price>
-    <sale_price>610000 SEK</sale_price>
+    <g:price>599000 SEK</g:price>
+    <price>599000 SEK</price>
+    <sale_price>599000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -14978,8 +15066,8 @@
     <vehicle_registration_plate>DDB14W</vehicle_registration_plate>
     <g:title>Lynk &amp; Co 08 PHEV</g:title>
     <title>Lynk &amp; Co 08 PHEV</title>
-    <g:description>PHEV. Från 7 534 kr/mån. Miltal: 2 501 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: DDB14W. Kontakta oss för mer information.</g:description>
-    <description>PHEV. Från 7 534 kr/mån. Miltal: 2 501 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: DDB14W. Kontakta oss för mer information.</description>
+    <g:description>PHEV. Från 7 376 kr/mån. Miltal: 2 501 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: DDB14W. Kontakta oss för mer information.</g:description>
+    <description>PHEV. Från 7 376 kr/mån. Miltal: 2 501 mil. Årsmodell: 2025. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: DDB14W. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/lynk-co-08-phev-ddb14w</g:link>
     <link>https://borasbil.se/bilar/lynk-co-08-phev-ddb14w</link>
     <url>https://borasbil.se/bilar/lynk-co-08-phev-ddb14w</url>
@@ -15000,9 +15088,9 @@
     <body_style>Sedan</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>479000 SEK</g:price>
-    <price>479000 SEK</price>
-    <sale_price>479000 SEK</sale_price>
+    <g:price>469000 SEK</g:price>
+    <price>469000 SEK</price>
+    <sale_price>469000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -15286,8 +15374,8 @@
     <vehicle_registration_plate>BBX93A</vehicle_registration_plate>
     <g:title>Volvo XC60 T6 Plus Dark Nordic Edt</g:title>
     <title>Volvo XC60 T6 Plus Dark Nordic Edt</title>
-    <g:description>T6 Plus Dark Nordic Edt. Från 10 483 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: BBX93A. Kontakta oss för mer information.</g:description>
-    <description>T6 Plus Dark Nordic Edt. Från 10 483 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: BBX93A. Kontakta oss för mer information.</description>
+    <g:description>T6 Plus Dark Nordic Edt. Från 9 893 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: BBX93A. Kontakta oss för mer information.</g:description>
+    <description>T6 Plus Dark Nordic Edt. Från 9 893 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: BBX93A. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc60-bbx93a</g:link>
     <link>https://borasbil.se/bilar/volvo-xc60-bbx93a</link>
     <url>https://borasbil.se/bilar/volvo-xc60-bbx93a</url>
@@ -15304,9 +15392,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>666500 SEK</g:price>
-    <price>666500 SEK</price>
-    <sale_price>666500 SEK</sale_price>
+    <g:price>629000 SEK</g:price>
+    <price>629000 SEK</price>
+    <sale_price>629000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Kinna Bil</component>
       <component name="country">SE</component>
@@ -15874,8 +15962,8 @@
     <vehicle_registration_plate>GCH30Z</vehicle_registration_plate>
     <g:title>Volvo XC90 T8 Ultra Black Edition</g:title>
     <title>Volvo XC90 T8 Ultra Black Edition</title>
-    <g:description>T8 Ultra Black Edition. Från 13 196 kr/mån. Miltal: 1 105 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: GCH30Z. Kontakta oss för mer information.</g:description>
-    <description>T8 Ultra Black Edition. Från 13 196 kr/mån. Miltal: 1 105 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: GCH30Z. Kontakta oss för mer information.</description>
+    <g:description>T8 Ultra Black Edition. Från 13 038 kr/mån. Miltal: 1 105 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: GCH30Z. Kontakta oss för mer information.</g:description>
+    <description>T8 Ultra Black Edition. Från 13 038 kr/mån. Miltal: 1 105 mil. Årsmodell: 2026. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: GCH30Z. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-xc90-gch30z</g:link>
     <link>https://borasbil.se/bilar/volvo-xc90-gch30z</link>
     <url>https://borasbil.se/bilar/volvo-xc90-gch30z</url>
@@ -15896,9 +15984,9 @@
     <body_style>SUV</body_style>
     <fuel_type>Bensin+El</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>839000 SEK</g:price>
-    <price>839000 SEK</price>
-    <sale_price>839000 SEK</sale_price>
+    <g:price>829000 SEK</g:price>
+    <price>829000 SEK</price>
+    <sale_price>829000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
