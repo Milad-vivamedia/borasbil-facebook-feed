@@ -5,6 +5,45 @@
     <link>https://borasbil.se</link>
     <description>Borås Bil Vehicle Inventory</description>
     <item>
+    <g:id>ea9e6527-87e0-526f-8777-4d36a8f4c3b4</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>ea9e6527-87e0-526f-8777-4d36a8f4c3b4</vehicle_id>
+    <vehicle_registration_plate>UOJ87S</vehicle_registration_plate>
+    <g:title>Renault Captur TCe 90 Zen</g:title>
+    <title>Renault Captur TCe 90 Zen</title>
+    <g:description>TCe 90 Zen. Från 2 123 kr/mån. Miltal: 6 582 mil. Årsmodell: 2021. Växellåda: Manuell. Bränsle: Bensin. Reg.nr: UOJ87S. Kontakta oss för mer information.</g:description>
+    <description>TCe 90 Zen. Från 2 123 kr/mån. Miltal: 6 582 mil. Årsmodell: 2021. Växellåda: Manuell. Bränsle: Bensin. Reg.nr: UOJ87S. Kontakta oss för mer information.</description>
+    <g:link>https://borasbil.se/bilar/renault-captur-uoj87s</g:link>
+    <link>https://borasbil.se/bilar/renault-captur-uoj87s</link>
+    <url>https://borasbil.se/bilar/renault-captur-uoj87s</url>
+    <g:brand>Renault</g:brand>
+    <brand>Renault</brand>
+    <make>Renault</make>
+    <model>Captur</model>
+    <year>2021</year>
+    <mileage>
+      <value>65820</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Gasoline</fuel_type>
+    <transmission>Manual</transmission>
+    <g:price>135000 SEK</g:price>
+    <price>135000 SEK</price>
+    <sale_price>135000 SEK</sale_price>
+    <address format="simple">
+      <component name="addr1">Borås Bil</component>
+      <component name="country">SE</component>
+    </address>
+    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    </item>
+    <item>
     <g:id>3bde174b-469c-5a6d-ba50-40863371c964</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -11358,8 +11397,8 @@
     <vehicle_registration_plate>NZR04S</vehicle_registration_plate>
     <g:title>Volvo EX30 P5 RWD Long Range Plus Black Edt</g:title>
     <title>Volvo EX30 P5 RWD Long Range Plus Black Edt</title>
-    <g:description>P5 RWD Long Range Plus Black Edt. Från 7 534 kr/mån. Miltal: 116 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: NZR04S. Kontakta oss för mer information.</g:description>
-    <description>P5 RWD Long Range Plus Black Edt. Från 7 534 kr/mån. Miltal: 116 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: NZR04S. Kontakta oss för mer information.</description>
+    <g:description>P5 RWD Long Range Plus Black Edt. Från 7 376 kr/mån. Miltal: 144 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: NZR04S. Kontakta oss för mer information.</g:description>
+    <description>P5 RWD Long Range Plus Black Edt. Från 7 376 kr/mån. Miltal: 144 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: NZR04S. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-ex30-p5-long-range-nzr04s</g:link>
     <link>https://borasbil.se/bilar/volvo-ex30-p5-long-range-nzr04s</link>
     <url>https://borasbil.se/bilar/volvo-ex30-p5-long-range-nzr04s</url>
@@ -11374,15 +11413,15 @@
     <model>EX30</model>
     <year>2027</year>
     <mileage>
-      <value>1160</value>
+      <value>1440</value>
       <unit>KM</unit>
     </mileage>
     <body_style>SUV</body_style>
     <fuel_type>Electric</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>479000 SEK</g:price>
-    <price>479000 SEK</price>
-    <sale_price>479000 SEK</sale_price>
+    <g:price>469000 SEK</g:price>
+    <price>469000 SEK</price>
+    <sale_price>469000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Bogesunds Bil Ulricehamn</component>
       <component name="country">SE</component>
