@@ -5,6 +5,226 @@
     <link>https://borasbil.se</link>
     <description>Borås Bil Vehicle Inventory</description>
     <item>
+    <g:id>729930bd-0078-50d0-96c4-2431c3618a5d</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>729930bd-0078-50d0-96c4-2431c3618a5d</vehicle_id>
+    <vehicle_registration_plate>LEH91Z</vehicle_registration_plate>
+    <g:title>Volvo XC60 Recharge T6II Plus D Edt./DRAG</g:title>
+    <title>Volvo XC60 Recharge T6II Plus D Edt./DRAG</title>
+    <g:description>Recharge T6II Plus D Edt./DRAG. Från 7 848 kr/mån. Miltal: 4 946 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LEH91Z. Kontakta oss för mer information.</g:description>
+    <description>Recharge T6II Plus D Edt./DRAG. Från 7 848 kr/mån. Miltal: 4 946 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: LEH91Z. Kontakta oss för mer information.</description>
+    <g:link>https://borasbil.se/bilar/volvo-xc60-leh91z</g:link>
+    <link>https://borasbil.se/bilar/volvo-xc60-leh91z</link>
+    <url>https://borasbil.se/bilar/volvo-xc60-leh91z</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/2049690d0ea748c59d9f57e476f04024/06756ad046e84b4d8a3c3c3419422bb3?format=jpeg&amp;w=800</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/2049690d0ea748c59d9f57e476f04024/06756ad046e84b4d8a3c3c3419422bb3?format=jpeg&amp;w=800</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>XC60</model>
+    <year>2024</year>
+    <mileage>
+      <value>49460</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>SUV</body_style>
+    <fuel_type>Bensin+El</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>499000 SEK</g:price>
+    <price>499000 SEK</price>
+    <sale_price>499000 SEK</sale_price>
+    <address format="simple">
+      <component name="addr1">Borås Bil</component>
+      <component name="country">SE</component>
+    </address>
+    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    </item>
+    <item>
+    <g:id>7cfe718d-d9b1-5498-807c-0c5a49c2f785</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>7cfe718d-d9b1-5498-807c-0c5a49c2f785</vehicle_id>
+    <vehicle_registration_plate>OKO572</vehicle_registration_plate>
+    <g:title>Renault ZOE PhII 52 Int Batteriköp IV</g:title>
+    <title>Renault ZOE PhII 52 Int Batteriköp IV</title>
+    <g:description>PhII 52 Int Batteriköp IV. Från 2 595 kr/mån. Miltal: 7 361 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: El. Reg.nr: OKO572. Kontakta oss för mer information.</g:description>
+    <description>PhII 52 Int Batteriköp IV. Från 2 595 kr/mån. Miltal: 7 361 mil. Årsmodell: 2022. Växellåda: Automat. Bränsle: El. Reg.nr: OKO572. Kontakta oss för mer information.</description>
+    <g:link>https://borasbil.se/bilar/renault-zoe-r135-oko572</g:link>
+    <link>https://borasbil.se/bilar/renault-zoe-r135-oko572</link>
+    <url>https://borasbil.se/bilar/renault-zoe-r135-oko572</url>
+    <g:brand>Renault</g:brand>
+    <brand>Renault</brand>
+    <make>Renault</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/d2b4eb0c38594c6fbd54cd814d5967ee/fea0b6349f3f4938b27eb73f045690e2?format=jpeg&amp;w=800</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/d2b4eb0c38594c6fbd54cd814d5967ee/fea0b6349f3f4938b27eb73f045690e2?format=jpeg&amp;w=800</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>ZOE</model>
+    <year>2022</year>
+    <mileage>
+      <value>73610</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>165000 SEK</g:price>
+    <price>165000 SEK</price>
+    <sale_price>165000 SEK</sale_price>
+    <address format="simple">
+      <component name="addr1">Borås Bil</component>
+      <component name="country">SE</component>
+    </address>
+    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    </item>
+    <item>
+    <g:id>40a4f3cf-b90f-5a80-94c7-44ac12c459a4</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>40a4f3cf-b90f-5a80-94c7-44ac12c459a4</vehicle_id>
+    <vehicle_registration_plate>UFA69E</vehicle_registration_plate>
+    <g:title>Renault ZOE PhII 52 Zen batteriköp II</g:title>
+    <title>Renault ZOE PhII 52 Zen batteriköp II</title>
+    <g:description>PhII 52 Zen batteriköp II. Från 2 343 kr/mån. Miltal: 7 550 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: El. Reg.nr: UFA69E. Kontakta oss för mer information.</g:description>
+    <description>PhII 52 Zen batteriköp II. Från 2 343 kr/mån. Miltal: 7 550 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: El. Reg.nr: UFA69E. Kontakta oss för mer information.</description>
+    <g:link>https://borasbil.se/bilar/renault-zoe-r110-ufa69e</g:link>
+    <link>https://borasbil.se/bilar/renault-zoe-r110-ufa69e</link>
+    <url>https://borasbil.se/bilar/renault-zoe-r110-ufa69e</url>
+    <g:brand>Renault</g:brand>
+    <brand>Renault</brand>
+    <make>Renault</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/5a32831efbd644c399149739ab50d0f9/bca7650872314c0483bc9689b881cc48?format=jpeg&amp;w=800</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/5a32831efbd644c399149739ab50d0f9/bca7650872314c0483bc9689b881cc48?format=jpeg&amp;w=800</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>ZOE</model>
+    <year>2021</year>
+    <mileage>
+      <value>75500</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Electric</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>149000 SEK</g:price>
+    <price>149000 SEK</price>
+    <sale_price>149000 SEK</sale_price>
+    <address format="simple">
+      <component name="addr1">Borås Bil</component>
+      <component name="country">SE</component>
+    </address>
+    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    </item>
+    <item>
+    <g:id>1e822871-d9b0-557e-9564-c39ae903d2b5</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>1e822871-d9b0-557e-9564-c39ae903d2b5</vehicle_id>
+    <vehicle_registration_plate>DYF54W</vehicle_registration_plate>
+    <g:title>Volvo V60 D3 AWD Mom Edt</g:title>
+    <title>Volvo V60 D3 AWD Mom Edt</title>
+    <g:description>D3 AWD Mom Edt. Från 2 815 kr/mån. Miltal: 19 481 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Diesel. Reg.nr: DYF54W. Kontakta oss för mer information.</g:description>
+    <description>D3 AWD Mom Edt. Från 2 815 kr/mån. Miltal: 19 481 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Diesel. Reg.nr: DYF54W. Kontakta oss för mer information.</description>
+    <g:link>https://borasbil.se/bilar/volvo-v60-dyf54w</g:link>
+    <link>https://borasbil.se/bilar/volvo-v60-dyf54w</link>
+    <url>https://borasbil.se/bilar/volvo-v60-dyf54w</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/798d6b89-9ec6-43c9-9d54-889ff7fa6c9a?format=jpeg&amp;w=800</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/798d6b89-9ec6-43c9-9d54-889ff7fa6c9a?format=jpeg&amp;w=800</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>V60</model>
+    <year>2019</year>
+    <mileage>
+      <value>194810</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Wagon</body_style>
+    <fuel_type>Diesel</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>179000 SEK</g:price>
+    <price>179000 SEK</price>
+    <sale_price>179000 SEK</sale_price>
+    <address format="simple">
+      <component name="addr1">Bogesunds Bil Ulricehamn</component>
+      <component name="country">SE</component>
+    </address>
+    <dealer_id>c2d1288f-1959-4cbe-afd2-9e60608c9a6b</dealer_id>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    </item>
+    <item>
+    <g:id>01a29df7-4a51-7e94-8937-7a3d3e9c079a</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>01a29df7-4a51-7e94-8937-7a3d3e9c079a</vehicle_id>
+    <vehicle_registration_plate>01a29df7</vehicle_registration_plate>
+    <g:title>Maxus T60 163hk 4WD 3500kg lastvikt</g:title>
+    <title>Maxus T60 163hk 4WD 3500kg lastvikt</title>
+    <g:description>163hk 4WD 3500kg lastvikt. Från 6 879 kr/mån. Miltal: 1 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: Diesel. Reg.nr: 01a29df7. Kontakta oss för mer information.</g:description>
+    <description>163hk 4WD 3500kg lastvikt. Från 6 879 kr/mån. Miltal: 1 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: Diesel. Reg.nr: 01a29df7. Kontakta oss för mer information.</description>
+    <g:link>https://borasbil.se/bilar/maxus-t60-01a29df7</g:link>
+    <link>https://borasbil.se/bilar/maxus-t60-01a29df7</link>
+    <url>https://borasbil.se/bilar/maxus-t60-01a29df7</url>
+    <g:brand>Maxus</g:brand>
+    <brand>Maxus</brand>
+    <make>Maxus</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/82298c09-3f51-41aa-a40a-89735816d1b2?format=jpeg&amp;w=800</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/82298c09-3f51-41aa-a40a-89735816d1b2?format=jpeg&amp;w=800</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>T60</model>
+    <year>2027</year>
+    <mileage>
+      <value>10</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>Sedan</body_style>
+    <fuel_type>Diesel</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>437375 SEK</g:price>
+    <price>437375 SEK</price>
+    <sale_price>437375 SEK</sale_price>
+    <address format="simple">
+      <component name="addr1">Borås Bil</component>
+      <component name="country">SE</component>
+    </address>
+    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>new</g:condition>
+    <condition>new</condition>
+    <state_of_vehicle>NEW</state_of_vehicle>
+    </item>
+    <item>
     <g:id>e7199f02-0ede-5d47-8f9a-609d136cb354</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -6831,50 +7051,6 @@
     <state_of_vehicle>USED</state_of_vehicle>
     </item>
     <item>
-    <g:id>9f5ec083-20ce-5024-b1ea-5c638ea7b71f</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>9f5ec083-20ce-5024-b1ea-5c638ea7b71f</vehicle_id>
-    <vehicle_registration_plate>DYF54W</vehicle_registration_plate>
-    <g:title>Volvo V60 D3 AWD Mom Edt</g:title>
-    <title>Volvo V60 D3 AWD Mom Edt</title>
-    <g:description>D3 AWD Mom Edt. Från 2 815 kr/mån. Miltal: 19 481 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Diesel. Reg.nr: DYF54W. Kontakta oss för mer information.</g:description>
-    <description>D3 AWD Mom Edt. Från 2 815 kr/mån. Miltal: 19 481 mil. Årsmodell: 2019. Växellåda: Automat. Bränsle: Diesel. Reg.nr: DYF54W. Kontakta oss för mer information.</description>
-    <g:link>https://borasbil.se/bilar/volvo-v60-dyf54w</g:link>
-    <link>https://borasbil.se/bilar/volvo-v60-dyf54w</link>
-    <url>https://borasbil.se/bilar/volvo-v60-dyf54w</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/1924af30-ed2b-46cf-a20f-dcb552e5939c?format=jpeg&amp;w=800</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/1924af30-ed2b-46cf-a20f-dcb552e5939c?format=jpeg&amp;w=800</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>V60</model>
-    <year>2019</year>
-    <mileage>
-      <value>194810</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>Wagon</body_style>
-    <fuel_type>Diesel</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>179000 SEK</g:price>
-    <price>179000 SEK</price>
-    <sale_price>179000 SEK</sale_price>
-    <address format="simple">
-      <component name="addr1">Borås Bil</component>
-      <component name="country">SE</component>
-    </address>
-    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
-    </item>
-    <item>
     <g:id>c1b12bfd-f108-5587-bdc2-7a2758946a86</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -9748,46 +9924,6 @@
       <component name="country">SE</component>
     </address>
     <dealer_id>0acea758-e5c9-412b-933a-8cd3c8e269f3</dealer_id>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>new</g:condition>
-    <condition>new</condition>
-    <state_of_vehicle>NEW</state_of_vehicle>
-    </item>
-    <item>
-    <g:id>1f20934b-5dec-487a-b58c-64cfe678bc31</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>1f20934b-5dec-487a-b58c-64cfe678bc31</vehicle_id>
-    <vehicle_registration_plate>WDH19M</vehicle_registration_plate>
-    <g:title>Volvo V60 T6 Plus Dark Nordic Edt</g:title>
-    <title>Volvo V60 T6 Plus Dark Nordic Edt</title>
-    <g:description>T6 Plus Dark Nordic Edt. Från 8 944 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: WDH19M. Kontakta oss för mer information.</g:description>
-    <description>T6 Plus Dark Nordic Edt. Från 8 944 kr/mån. Årsmodell: 2027. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: WDH19M. Kontakta oss för mer information.</description>
-    <g:link>https://borasbil.se/bilar/volvo-v60-wdh19m</g:link>
-    <link>https://borasbil.se/bilar/volvo-v60-wdh19m</link>
-    <url>https://borasbil.se/bilar/volvo-v60-wdh19m</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/bd1feec394784c27a4e087e0e1699740/9a4504006b6941e59e79520ae4e7257f?format=jpeg&amp;w=800</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/bd1feec394784c27a4e087e0e1699740/9a4504006b6941e59e79520ae4e7257f?format=jpeg&amp;w=800</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>V60</model>
-    <year>2027</year>
-    <body_style>Wagon</body_style>
-    <fuel_type>Bensin+El</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>568700 SEK</g:price>
-    <price>568700 SEK</price>
-    <sale_price>568700 SEK</sale_price>
-    <address format="simple">
-      <component name="addr1">Borås Bil</component>
-      <component name="country">SE</component>
-    </address>
-    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
     <g:availability>in stock</g:availability>
     <availability>in stock</availability>
     <g:condition>new</g:condition>
