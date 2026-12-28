@@ -5720,9 +5720,9 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/330d87c925424905b720d20af0541c37/810fc1de1e2046b1b04040cd474149b4?format=jpeg&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/f4ec2415508f4c359827c19ff54076d1/8ca6eea720b047399b4ec8b02a36b1a0?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/330d87c925424905b720d20af0541c37/810fc1de1e2046b1b04040cd474149b4?format=jpeg&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/f4ec2415508f4c359827c19ff54076d1/8ca6eea720b047399b4ec8b02a36b1a0?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>S60</model>
@@ -11009,50 +11009,6 @@
     </mileage>
     <body_style>Sedan</body_style>
     <fuel_type>Bensin+El</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>239000 SEK</g:price>
-    <price>239000 SEK</price>
-    <sale_price>239000 SEK</sale_price>
-    <address format="simple">
-      <component name="addr1">Borås Bil</component>
-      <component name="country">SE</component>
-    </address>
-    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
-    </item>
-    <item>
-    <g:id>b6e26714-701d-417d-be1b-1216cfc7041a</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>b6e26714-701d-417d-be1b-1216cfc7041a</vehicle_id>
-    <vehicle_registration_plate>UXY25L</vehicle_registration_plate>
-    <g:title>Renault Mégane E-TECH Evolution ER 60kWh/130hk</g:title>
-    <title>Renault Mégane E-TECH Evolution ER 60kWh/130hk</title>
-    <g:description>Evolution ER 60kWh/130hk. Från 3 759 kr/mån. Miltal: 7 188 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: El. Reg.nr: UXY25L. Kontakta oss för mer information.</g:description>
-    <description>Evolution ER 60kWh/130hk. Från 3 759 kr/mån. Miltal: 7 188 mil. Årsmodell: 2023. Växellåda: Automat. Bränsle: El. Reg.nr: UXY25L. Kontakta oss för mer information.</description>
-    <g:link>https://borasbil.se/bilar/renault-megane-e-tech-uxy25l</g:link>
-    <link>https://borasbil.se/bilar/renault-megane-e-tech-uxy25l</link>
-    <url>https://borasbil.se/bilar/renault-megane-e-tech-uxy25l</url>
-    <g:brand>Renault</g:brand>
-    <brand>Renault</brand>
-    <make>Renault</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/52c603f1329b4483b0c68050c0594c37/a3f7483847d84983a1f1a10cdcde51ea?format=jpeg&amp;w=800</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/52c603f1329b4483b0c68050c0594c37/a3f7483847d84983a1f1a10cdcde51ea?format=jpeg&amp;w=800</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>Mégane E-TECH</model>
-    <year>2023</year>
-    <mileage>
-      <value>71880</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <fuel_type>Electric</fuel_type>
     <transmission>Automatic</transmission>
     <g:price>239000 SEK</g:price>
     <price>239000 SEK</price>
