@@ -5,6 +5,50 @@
     <link>https://borasbil.se</link>
     <description>Borås Bil Vehicle Inventory</description>
     <item>
+    <g:id>d7f644d9-f87d-5457-86c7-084ae0fa8b26</g:id>
+    <g:google_product_category>916</g:google_product_category>
+    <g:fb_product_category>173</g:fb_product_category>
+    <vehicle_id>d7f644d9-f87d-5457-86c7-084ae0fa8b26</vehicle_id>
+    <vehicle_registration_plate>HWX67S</vehicle_registration_plate>
+    <g:title>Volvo XC60 Recharge T8 R-Design</g:title>
+    <title>Volvo XC60 Recharge T8 R-Design</title>
+    <g:description>Recharge T8 R-Design. Från 5 961 kr/mån. Miltal: 13 492 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: HWX67S. Kontakta oss för mer information.</g:description>
+    <description>Recharge T8 R-Design. Från 5 961 kr/mån. Miltal: 13 492 mil. Årsmodell: 2021. Växellåda: Automat. Bränsle: Bensin+El. Reg.nr: HWX67S. Kontakta oss för mer information.</description>
+    <g:link>https://borasbil.se/bilar/volvo-xc60-hwx67s</g:link>
+    <link>https://borasbil.se/bilar/volvo-xc60-hwx67s</link>
+    <url>https://borasbil.se/bilar/volvo-xc60-hwx67s</url>
+    <g:brand>Volvo</g:brand>
+    <brand>Volvo</brand>
+    <make>Volvo</make>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/ab4f628cf59b4f768205b5bc9ce27753/e0cc193c2f214414a674e58301404df6?format=jpeg&amp;w=800</g:image_link>
+    <image>
+      <url>https://cdn.wayke.se/cfit/v3/ab4f628cf59b4f768205b5bc9ce27753/e0cc193c2f214414a674e58301404df6?format=jpeg&amp;w=800</url>
+      <tag>Exterior</tag>
+    </image>
+    <model>XC60</model>
+    <year>2021</year>
+    <mileage>
+      <value>134920</value>
+      <unit>KM</unit>
+    </mileage>
+    <body_style>SUV</body_style>
+    <fuel_type>Bensin+El</fuel_type>
+    <transmission>Automatic</transmission>
+    <g:price>379000 SEK</g:price>
+    <price>379000 SEK</price>
+    <sale_price>379000 SEK</sale_price>
+    <address format="simple">
+      <component name="addr1">Bogesunds Bil Ulricehamn</component>
+      <component name="country">SE</component>
+    </address>
+    <dealer_id>c2d1288f-1959-4cbe-afd2-9e60608c9a6b</dealer_id>
+    <g:availability>in stock</g:availability>
+    <availability>in stock</availability>
+    <g:condition>used</g:condition>
+    <condition>used</condition>
+    <state_of_vehicle>USED</state_of_vehicle>
+    </item>
+    <item>
     <g:id>1a76db4a-3e48-5d05-9cc5-68b7846182ee</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -2396,50 +2440,6 @@
     <g:price>409000 SEK</g:price>
     <price>409000 SEK</price>
     <sale_price>409000 SEK</sale_price>
-    <address format="simple">
-      <component name="addr1">Borås Bil</component>
-      <component name="country">SE</component>
-    </address>
-    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
-    </item>
-    <item>
-    <g:id>a4508ff1-6225-529b-91a6-2cb46d65dcc9</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>a4508ff1-6225-529b-91a6-2cb46d65dcc9</vehicle_id>
-    <vehicle_registration_plate>DFB33S</vehicle_registration_plate>
-    <g:title>Volvo XC40 T3 FWD aut Mom Edt</g:title>
-    <title>Volvo XC40 T3 FWD aut Mom Edt</title>
-    <g:description>T3 FWD aut Mom Edt. Från 3 602 kr/mån. Miltal: 13 390 mil. Årsmodell: 2020. Växellåda: Automat. Bränsle: Bensin. Reg.nr: DFB33S. Kontakta oss för mer information.</g:description>
-    <description>T3 FWD aut Mom Edt. Från 3 602 kr/mån. Miltal: 13 390 mil. Årsmodell: 2020. Växellåda: Automat. Bränsle: Bensin. Reg.nr: DFB33S. Kontakta oss för mer information.</description>
-    <g:link>https://borasbil.se/bilar/volvo-xc40-dfb33s</g:link>
-    <link>https://borasbil.se/bilar/volvo-xc40-dfb33s</link>
-    <url>https://borasbil.se/bilar/volvo-xc40-dfb33s</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/38440c50-3788-4035-a308-c63baf5523f6?format=jpeg&amp;w=800</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/38440c50-3788-4035-a308-c63baf5523f6?format=jpeg&amp;w=800</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>XC40</model>
-    <year>2020</year>
-    <mileage>
-      <value>133900</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>SUV</body_style>
-    <fuel_type>Gasoline</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>229000 SEK</g:price>
-    <price>229000 SEK</price>
-    <sale_price>229000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Borås Bil</component>
       <component name="country">SE</component>
@@ -5231,9 +5231,9 @@
     <g:brand>Volvo</g:brand>
     <brand>Volvo</brand>
     <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/ce92fbad64a7485f9fce16640e532e88/5e265e94d3fa4474953a27e8b55ae4f6?format=jpeg&amp;w=800</g:image_link>
+    <g:image_link>https://cdn.wayke.se/cfit/v3/b7fcf76a2db545e3a122771772070c31/615ec4c372f047c29752e0c8c854846f?format=jpeg&amp;w=800</g:image_link>
     <image>
-      <url>https://cdn.wayke.se/cfit/v3/ce92fbad64a7485f9fce16640e532e88/5e265e94d3fa4474953a27e8b55ae4f6?format=jpeg&amp;w=800</url>
+      <url>https://cdn.wayke.se/cfit/v3/b7fcf76a2db545e3a122771772070c31/615ec4c372f047c29752e0c8c854846f?format=jpeg&amp;w=800</url>
       <tag>Exterior</tag>
     </image>
     <model>V60</model>
@@ -6209,50 +6209,6 @@
       <component name="country">SE</component>
     </address>
     <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
-    </item>
-    <item>
-    <g:id>863ea7fa-81b8-5e64-8976-d1ac227fbaf3</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>863ea7fa-81b8-5e64-8976-d1ac227fbaf3</vehicle_id>
-    <vehicle_registration_plate>PLY643</vehicle_registration_plate>
-    <g:title>Volvo V60 D3 Mom SE II</g:title>
-    <title>Volvo V60 D3 Mom SE II</title>
-    <g:description>D3 Mom SE II. Från 4 074 kr/mån. Miltal: 4 320 mil. Årsmodell: 2020. Växellåda: Automat. Bränsle: Diesel. Reg.nr: PLY643. Kontakta oss för mer information.</g:description>
-    <description>D3 Mom SE II. Från 4 074 kr/mån. Miltal: 4 320 mil. Årsmodell: 2020. Växellåda: Automat. Bränsle: Diesel. Reg.nr: PLY643. Kontakta oss för mer information.</description>
-    <g:link>https://borasbil.se/bilar/volvo-v60-ply643</g:link>
-    <link>https://borasbil.se/bilar/volvo-v60-ply643</link>
-    <url>https://borasbil.se/bilar/volvo-v60-ply643</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/6862ed3c-6d8b-41c8-9214-2349569d6a47?format=jpeg&amp;w=800</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/6862ed3c-6d8b-41c8-9214-2349569d6a47?format=jpeg&amp;w=800</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>V60</model>
-    <year>2020</year>
-    <mileage>
-      <value>43200</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>Wagon</body_style>
-    <fuel_type>Diesel</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>259000 SEK</g:price>
-    <price>259000 SEK</price>
-    <sale_price>259000 SEK</sale_price>
-    <address format="simple">
-      <component name="addr1">Bogesunds Bil Ulricehamn</component>
-      <component name="country">SE</component>
-    </address>
-    <dealer_id>c2d1288f-1959-4cbe-afd2-9e60608c9a6b</dealer_id>
     <g:availability>in stock</g:availability>
     <availability>in stock</availability>
     <g:condition>used</g:condition>
@@ -8624,50 +8580,6 @@
     <state_of_vehicle>USED</state_of_vehicle>
     </item>
     <item>
-    <g:id>ebe46a1a-3acc-50cc-92bc-7e2328a4e1d4</g:id>
-    <g:google_product_category>916</g:google_product_category>
-    <g:fb_product_category>173</g:fb_product_category>
-    <vehicle_id>ebe46a1a-3acc-50cc-92bc-7e2328a4e1d4</vehicle_id>
-    <vehicle_registration_plate>YLM69R</vehicle_registration_plate>
-    <g:title>Volvo C40 Recharge Twin Ultimate</g:title>
-    <title>Volvo C40 Recharge Twin Ultimate</title>
-    <g:description>Recharge Twin Ultimate. Från 6 118 kr/mån. Miltal: 9 512 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: El. Reg.nr: YLM69R. Kontakta oss för mer information.</g:description>
-    <description>Recharge Twin Ultimate. Från 6 118 kr/mån. Miltal: 9 512 mil. Årsmodell: 2024. Växellåda: Automat. Bränsle: El. Reg.nr: YLM69R. Kontakta oss för mer information.</description>
-    <g:link>https://borasbil.se/bilar/volvo-c40-recharge-twin-motor-ylm69r</g:link>
-    <link>https://borasbil.se/bilar/volvo-c40-recharge-twin-motor-ylm69r</link>
-    <url>https://borasbil.se/bilar/volvo-c40-recharge-twin-motor-ylm69r</url>
-    <g:brand>Volvo</g:brand>
-    <brand>Volvo</brand>
-    <make>Volvo</make>
-    <g:image_link>https://cdn.wayke.se/cfit/v3/52da3e3db04247fa952090c3872bf0f7/b3e4773cd2c44e8192062d86cd605f4b?format=jpeg&amp;w=800</g:image_link>
-    <image>
-      <url>https://cdn.wayke.se/cfit/v3/52da3e3db04247fa952090c3872bf0f7/b3e4773cd2c44e8192062d86cd605f4b?format=jpeg&amp;w=800</url>
-      <tag>Exterior</tag>
-    </image>
-    <model>C40</model>
-    <year>2024</year>
-    <mileage>
-      <value>95120</value>
-      <unit>KM</unit>
-    </mileage>
-    <body_style>Sedan</body_style>
-    <fuel_type>Electric</fuel_type>
-    <transmission>Automatic</transmission>
-    <g:price>389000 SEK</g:price>
-    <price>389000 SEK</price>
-    <sale_price>389000 SEK</sale_price>
-    <address format="simple">
-      <component name="addr1">Borås Bil</component>
-      <component name="country">SE</component>
-    </address>
-    <dealer_id>56b1373f-95bd-4e74-9030-15708ada078d</dealer_id>
-    <g:availability>in stock</g:availability>
-    <availability>in stock</availability>
-    <g:condition>used</g:condition>
-    <condition>used</condition>
-    <state_of_vehicle>USED</state_of_vehicle>
-    </item>
-    <item>
     <g:id>ff4aad9e-8886-5e51-a025-798fa21ebb26</g:id>
     <g:google_product_category>916</g:google_product_category>
     <g:fb_product_category>173</g:fb_product_category>
@@ -9687,8 +9599,8 @@
     <vehicle_registration_plate>EEY07N</vehicle_registration_plate>
     <g:title>Volvo EC40 Single M ExtR Plus SE</g:title>
     <title>Volvo EC40 Single M ExtR Plus SE</title>
-    <g:description>Single M ExtR Plus SE. Från 8 792 kr/mån. Miltal: 343 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: EEY07N. Kontakta oss för mer information.</g:description>
-    <description>Single M ExtR Plus SE. Från 8 792 kr/mån. Miltal: 343 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: EEY07N. Kontakta oss för mer information.</description>
+    <g:description>Single M ExtR Plus SE. Från 8 635 kr/mån. Miltal: 426 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: EEY07N. Kontakta oss för mer information.</g:description>
+    <description>Single M ExtR Plus SE. Från 8 635 kr/mån. Miltal: 426 mil. Årsmodell: 2027. Växellåda: Automat. Bränsle: El. Reg.nr: EEY07N. Kontakta oss för mer information.</description>
     <g:link>https://borasbil.se/bilar/volvo-ec40-single-motor-extended-range-eey07n</g:link>
     <link>https://borasbil.se/bilar/volvo-ec40-single-motor-extended-range-eey07n</link>
     <url>https://borasbil.se/bilar/volvo-ec40-single-motor-extended-range-eey07n</url>
@@ -9703,15 +9615,15 @@
     <model>EC40</model>
     <year>2027</year>
     <mileage>
-      <value>3430</value>
+      <value>4260</value>
       <unit>KM</unit>
     </mileage>
     <body_style>Sedan</body_style>
     <fuel_type>Electric</fuel_type>
     <transmission>Automatic</transmission>
-    <g:price>559000 SEK</g:price>
-    <price>559000 SEK</price>
-    <sale_price>559000 SEK</sale_price>
+    <g:price>549000 SEK</g:price>
+    <price>549000 SEK</price>
+    <sale_price>549000 SEK</sale_price>
     <address format="simple">
       <component name="addr1">Bogesunds Bil Ulricehamn</component>
       <component name="country">SE</component>
